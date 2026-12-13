@@ -10,5 +10,12 @@ if fail = LoadPackage("AutoDoc", "2018.02.14") then
     Error("AutoDoc version 2018.02.14 or newer is required.");
 fi;
 
-AutoDoc(rec( gapdoc := rec( main := "NoCK.xml" ),
-             scaffold := rec( MainPage := false )));
+AutoDoc(rec(
+    scaffold := rec(
+        includes := [ "chapters.xml" ],
+        bib := "NoCKbib.xml",
+        entities := rec(
+            NoCK := "<Package>NoCK</Package>",
+        ),
+    ),
+));
