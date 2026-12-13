@@ -1,16 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE Book SYSTEM "gapdoc.dtd"
-[<!ENTITY NoCK "<Package>NoCK</Package>">] >
-
-<Book Name="NoCK">
-
-<#Include SYSTEM "title.xml">
-
-<TableOfContents/>
-
-<Body>
-
-
 <Chapter> <Heading>Notation</Heading>
 
 We use the notation and convention for real Lie algebras as is from CoReLG Package, <Cite Key="CoReLG" />.
@@ -164,11 +151,3 @@ gap> NonCompactDimension( G );
 Number 25 is not in output of <A>AllZeroDH</A> function, so for <M>\mathfrak{g}=e_{6(6)}</M> and 
 <M>\mathfrak{h}=\mathfrak{so}(5,5)</M> our algoritm does not provide a solution to the problem.
 </Chapter>
-</Body>
-
-<Bibliography Databases="NoCKbib.xml" />
-
-<TheIndex/>
-
-
-</Book>
