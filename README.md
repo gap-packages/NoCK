@@ -21,7 +21,7 @@ For details on how to use the NoCK package see the package documentation in the 
 
 The manual of NoCK is contained in /pkg/NoCK-XX/doc. An online version can be found [here](https://gap-packages.github.io/NoCK/doc/chap0.html).
 
-# Package using for documentation/preperation
+# Package used for documentation/preparation
 
 * [GAPDoc](http://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc/index.html)
 * [GAP Example Package](https://gap-packages.github.io/example/)

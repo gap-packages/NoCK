@@ -29,7 +29,7 @@ Classification can be found in Table 9 in <Cite Key="onvin" />, p. 312-317.
 
 <Chapter> <Heading>Obstruction for the existence of compact Clifford-Klein form</Heading>
 
-In this chapter we describe functions for algorithm from <Cite Key="our"/>.
+In this chapter we describe functions for the algorithm from <Cite Key="our"/>.
 <Section> <Heading>Technical functions</Heading>
 <ManSection>
 <Func Name="NonCompactDimension"  Arg="G"
@@ -73,7 +73,7 @@ t^9+t^5+t^4+1
 <Description>
 Let <M>G^C</M> be a complex Lie algebra of the type <A>type</A> and the rank <A>rank</A>. Let <M>G</M> be a real form of <M>G^C</M>
  with the index <A>id</A> (see <A>RealFormsInformation</A>,<Cite Key="CoReLG"/>). This function returns the set of degrees of <M>P(t)</M>
- that have zero coefficients over all permutation (see Section 7 in <Cite Key="our"/>).
+ that have zero coefficients over all permutations (see Section 7 in <Cite Key="our"/>).
 <Example>
 gap> AllZeroDH("F",4,2); 
 [ 1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27 ]
@@ -84,10 +84,10 @@ gap> AllZeroDH("F",4,2);
 </Chapter>
 <Chapter> <Heading>Algorithm example</Heading>
 
-In this chapter we use additionaly functions from the following packages: CoReLG <Cite Key="CoReLG"/> and SLA <Cite Key="SLA"/>.
+In this chapter we use additional functions from the following packages: CoReLG <Cite Key="CoReLG"/> and SLA <Cite Key="SLA"/>.
 
 
-We will show in detail the split case (for a non-split case you should use algoritm to generate regular subalgebras from <Cite Key="DFG"/>).
+We will show in detail the split case (for a non-split case you should use the algorithm to generate regular subalgebras from <Cite Key="DFG"/>).
 
 
 For example, we take <M>G=\mathfrak{e}_{6(6)}</M> (tuple "E",6,2 in CoReLG notation). We calculate <A>AllZeroDH</A> on it.
@@ -98,7 +98,7 @@ gap> AllZeroDH("E",6,2);
  28, 29, 30, 31, 32, 35, 36, 37, 38, 39, 40, 41 ]
 </Example>
 
-We generate all regular subalgebras of complexification.
+We generate all regular subalgebras of the complexification.
 <Example>
 gap> GC:=SimpleLieAlgebra("E",6,Rationals);;  
 gap> REG:=RegularSemisimpleSubalgebras(GC);;
@@ -108,7 +108,7 @@ gap> L0:=List( REG, SemiSimpleType );
  "A2 A2 A2" ]
 </Example>
 
-For each subalgebras we take the split real form and calculate its non-compact dimension.
+For each subalgebra we take the split real form and calculate its non-compact dimension.
 
 <Example>
 gap> L0[4]; 
@@ -126,8 +126,8 @@ gap> NonCompactDimension( G );
 14
 </Example>
 
-Number 14 is in output of <A>AllZeroDH</A> function, so for <M>\mathfrak{g}=e_{6(6)}</M> and 
-<M>\mathfrak{h}=\mathfrak{sl}(5,\mathbb{R})</M> corresponding homogeneous spaces <M>G/H</M> do not have compact 
+Number 14 is in the output of the <A>AllZeroDH</A> function, so for <M>\mathfrak{g}=e_{6(6)}</M> and 
+<M>\mathfrak{h}=\mathfrak{sl}(5,\mathbb{R})</M> the corresponding homogeneous spaces <M>G/H</M> do not have compact 
 Clifford–Klein forms.
 
 <Example>
@@ -148,6 +148,6 @@ gap> NonCompactDimension( G );
 25
 </Example>
 
-Number 25 is not in output of <A>AllZeroDH</A> function, so for <M>\mathfrak{g}=e_{6(6)}</M> and 
-<M>\mathfrak{h}=\mathfrak{so}(5,5)</M> our algoritm does not provide a solution to the problem.
+Number 25 is not in the output of the <A>AllZeroDH</A> function, so for <M>\mathfrak{g}=e_{6(6)}</M> and 
+<M>\mathfrak{h}=\mathfrak{so}(5,5)</M> our algorithm does not provide a solution to the problem.
 </Chapter>
